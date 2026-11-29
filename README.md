@@ -29,12 +29,6 @@ Method: "Standard RO Inversions in the Neutral Atmosphere" (Sokolovskiy, UCAR/CD
 **Why:** CTS-SAT-2's OEM7720 is a dual antenna receiver and computes heading itself. This lets us check it and get the angles in the orbit frame.
 
 **Data:** `attitude/data/GNSSdata-aug10.txt`, CTS-SAT-1 `BESTXYZ` from Aug 10 2026 (single antenna, 320 good fixes). With no real dual antenna log yet, the script adds a simulated second antenna 0.3 m away with 3 mm noise, so the position and velocity are real but the attitude is not.
-
-**Accuracy:** Yaw and pitch come back within about 0.6 deg RMS of the simulated truth, as expected for 3 mm on 0.3 m. Differencing two code-based position fixes is not usable at this baseline length.
-
-## Running
-
-```
 uv sync
 uv run python radio_occultation/radio_occultation.py
 uv run python attitude/attitude.py
