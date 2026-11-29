@@ -1,7 +1,7 @@
 [project]
 name = "cts-sat-2-gnss-testing"
 version = "0.1.0"
-description = "GNSS testing code for CTS-SAT-2: radio occultation retrieval"
+description = "GNSS testing code for CTS-SAT-2: radio occultation retrieval and dual antenna attitude"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

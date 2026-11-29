@@ -1,5 +1,5 @@
 # GPS radio occultation retrieval (CDAAC standard steps) for COSMIC-1, COSMIC-2 and CDAAC ionosphere files.
-# Run with: python radio_occultation.py
+# Run with: uv run python radio_occultation/radio_occultation.py
 # Data folders next to this file: data, data_cosmic2, data_iono, data_geoid (EGM96)
 
 
@@ -942,11 +942,5 @@ def compare_ionosphere(folder, out_png):
 
 if __name__ == "__main__":
     compare("data", "atmPhs", "results.png")
-
-
-if __name__ == "__main__":
     compare("data_cosmic2", "conPhs", "results_cosmic2.png")
-
-
-if __name__ == "__main__":
     compare_ionosphere("data_iono", "results_iono.png")
