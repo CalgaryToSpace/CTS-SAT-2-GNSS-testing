@@ -218,3 +218,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# script outputs
+*.png
+attitude/attitude_results.csv
